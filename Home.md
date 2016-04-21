@@ -1,7 +1,6 @@
+Instructions.
 
-or Instructions.
-
-1.	Task01
+1. Task01
 
 1.1.	Running with eclipse or NetBeans.
 1.1.1.	Import the libs in the directory lib.
