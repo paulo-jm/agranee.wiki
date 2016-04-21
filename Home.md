@@ -1,8 +1,8 @@
-Instructions.
+Instructions
 
 1. Task01
 
-1.1.	Running with eclipse or NetBeans.
+1.1.	Running with eclipse or NetBeans.<br>
 1.1.1.	Import the libs in the directory lib.
 1.1.2.	Run as java application the class "ca.agranee.task01.http.Server" and pass the port number as arguments. The default port is 8080.
 1.1.3.	Go to the browser and enter in the URL "localhost:[port]/task01".
